@@ -1,0 +1,81 @@
+{
+    "categories": [
+        {
+            "name": "Interpolation",
+            "methods": [
+                {
+                    "name": "Newton's Divided Difference",
+                    "module": "scripts.interpolation.newtons_divided_difference"
+                },
+                {
+                    "name": "Lagrange",
+                    "module": "scripts.interpolation.lagrange"
+                }
+            ]
+        },
+        {
+            "name": "Roots",
+            "methods": [
+                {
+                    "name": "Bisection",
+                    "module": "scripts.roots.bisection"
+                },
+                {
+                    "name": "False Position (Regula Falsi)",
+                    "module": "scripts.roots.false_position"
+                },
+                {
+                    "name": "Simple Fixed Point",
+                    "module": "scripts.roots.simple_fixed_point"
+                },
+                {
+                    "name": "Newton Raphson",
+                    "module": "scripts.roots.newton_raphson"
+                },
+                {
+                    "name": "Secant Method",
+                    "module": "scripts.roots.secant_method"
+                },
+                {
+                    "name": "Modified Secant Method",
+                    "module": "scripts.roots.modified_secant_method"
+                },
+                {
+                    "name": "Brent's Method",
+                    "module": "scripts.roots.brents_method"
+                }
+            ]
+        },
+        {
+            "name": "Numerical Calculus",
+            "methods": [
+                {
+                    "name": "Differentiation",
+                    "module": "scripts.numerical_calculus.numerical_differentiation"
+                },
+                {
+                    "name": "Integration",
+                    "module": "scripts.numerical_calculus.numerical_integration"
+                }
+            ]
+        },
+        {
+            "name": "Multiple Linear Equations",
+            "methods": [
+                {
+                    "name": "Gauss-Seidel Method",
+                    "module": "scripts.multiple_linear_equations.gauss_seidel"
+                }
+            ]
+        },
+        {
+            "name": "Curve Fitting",
+            "methods": [
+                {
+                    "name": "Least Squares Regression",
+                    "module": "scripts.curve_fitting.least_square_regression"
+                }
+            ]
+        }
+    ]
+}
